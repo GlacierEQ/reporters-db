@@ -11,11 +11,61 @@
  - Other features (suggestions welcome)?
 
 ## Upcoming Changes
+ -
+
+
+## Current Version
+- 3.2.65 (2026-05-19)
+
+Changes:
+
+ - Add Virgin Islands Superior Court neutral citation reporter (VI Super) (#252)
+
+## Past Versions
+
+- 3.2.64 (2026-03-25)
+
+Changes:
+
+ - Add Wash. 3d reporter
+ - Add Wash App 2d
+ - Add Arizona Digest
+ - Add variations
+ - Update United States Patents Quarterly with a pattern observed in USPTO and the reporter's own usage
+
+- 3.2.62 (2025-11-21)
+
+Changes:
+
+  - Add Wash. 3d reporter
+
+- 3.2.61 (2025-10-20)
+
+Changes:
+
+ - Add NW3d series
+
+
+- 3.2.59 (2025-10-08)
+
+Changes:
+
+ - Add regex and examples to DNH #235
+
+
+- 3.2.58 (2025-08-27)
+
+Changes:
+
+ - add Texas business court reporter #231
+
+- 3.2.57 (2025-07-27)
+
+Changes:
 
  - Remove repeated reporter `C.I.T.` and add it as a variation of `Ct. Int'l Trade`
  - Move variation `M.` to correct reporter `Mich.`
-
-## Current Version
+ - Update Volume regex
 
 - 3.2.56 (2025-05-23)
 
@@ -27,8 +77,6 @@ Changes:
  - Support Python 3.13
  - Add "P3d" abbreviation to reporters.json #224
 
-
-## Past Versions
 
 - 3.2.54 (2025-02-21)
 
