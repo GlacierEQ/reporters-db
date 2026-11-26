@@ -15,13 +15,37 @@
 
 
 ## Current Version
+- 3.2.68 (2026-11-18)
+
+Changes:
+
+ - Drop support for Python 3.9 and 3.10, which are EOL (3.9 is no longer available on GitHub's ubuntu-latest runners), and add support for Python 3.14 (#289)
+ - Publish to PyPI with trusted publishing instead of an API token. (#291)
+ - Add the "FLRA" variation of Decisions of the Federal Labor Relations Authority, and start that edition in 1979, the year the Authority began issuing decisions. (#293)
+
+## Past Versions
+
+- 3.2.67 (2026-10-09)
+
+Changes:
+
+ - Add a PR template with an AI Disclosure section (#276)
+ - Add "N.M.I." and "N. M. I." variations to Northern Mariana Islands Reporter ("N. Mar. I.") (#283)
+
+- 3.2.66 (2026-06-25)
+
+Changes:
+
+ - Add "I&N Dec" variation and example to I. & N. Dec. reporter (#257)
+ - Add no-trailing-period "App. Div. 2d"/"App. Div. 3d" variations to A.D. reporter (#258)
+ - Add "Cal.3rd" and "Cal.2nd" variations to California Reports ("Cal. 3d", "Cal. 2d") (#262)
+ - Add unspaced "USPQ2d (BNA)" and bracketed "[BNA]" variations to U.S.P.Q. (BNA) reporter (#248)
+
 - 3.2.65 (2026-05-19)
 
 Changes:
 
  - Add Virgin Islands Superior Court neutral citation reporter (VI Super) (#252)
-
-## Past Versions
 
 - 3.2.64 (2026-03-25)
 
